@@ -1,0 +1,6 @@
+{
+  "name": "Einstein Bots Mentor & QA Workbench",
+  "description": "Salesforce Einstein Bots mentor, step-by-step implementation guide, interactive Support Buddy simulator, and QA testing suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
